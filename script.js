@@ -189,7 +189,7 @@ message: `人と一緒にいると、相手の感情に引っ張られたり、�
 {
 id: "13",
 titleEn: "Breathe Deeply",
-titleJa: "神殿に入る深く息をする",
+titleJa: "深く息をする",
 affirmationEn: "With every breath, I return to myself.",
 affirmationJa: "一息ごとに、私は私へ還ります。",
 mmessage: `あなたは長い間、自分以外の誰かのために心を尽くしてきたのかもしれません。考えること、決めること、気を配ること。家族や周囲のことを優先して、頑張るのが当たり前になると、気づかないうちに身体にも力が入り、呼吸が浅くなっていることがあります。
